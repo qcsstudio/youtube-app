@@ -300,7 +300,7 @@ exports.deleteComment = async (req, res) => {
 
     res.json({
       success: true,
-      message: "🗑 Comment deleted successfully"
+      message: "Comment deleted successfully"
     });
   } catch (err) {
     console.error(err);
